@@ -1,84 +1,48 @@
-<div align="center">
+# Jorge Luis Guzmán Lazo
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Jorge%20Luis%20&fontColor=ffffff&fontSize=52&fontAlignY=55&desc=Astrophysics%20%7C%20Data%20Science%20%7C%20Protoplanetary%20Disks&descAlignY=75&descSize=15&animation=fadeIn" />
+**Astrophysics student at Universidad de Santiago de Chile (USACH)**<br>
+Protoplanetary disks · ALMA imaging · Scientific software
 
-</div>
+[Website](https://astrojorgeluis.github.io/) · [CV](https://astrojorgeluis.github.io/cv/) · [ORCID](https://orcid.org/0009-0006-0883-7659) · [Email](mailto:jorge.guzman.l@usach.cl)
 
-<br/>
+I study the disks of gas and dust where planets form, and I write open-source software to measure them. I am in the final stage of a degree in Astrophysics with a specialization in Data Science, and I expect to graduate in 2027. My undergraduate thesis compares image reconstruction methods for ALMA observations of a protoplanetary disk.
 
-```
-"From failing, you learn. From success, not so much."
-```
+## DISCO
 
----
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://astrojorgeluis.github.io/disco-astronomy/readme/disco-logo-dark.svg">
+    <img src="https://astrojorgeluis.github.io/disco-astronomy/readme/disco-logo.svg" alt="DISCO" width="260">
+  </picture>
+</p>
 
-### 👾 About me
+**Deprojection Image Software for Circumstellar Objects** is my main project. Most disks around young stars look tilted, so their round rings appear as ellipses. DISCO measures the tilt with a neural network, shows the disk from above, and measures its rings, size, flux and dust mass.
 
-Final-year Astrophysics student at the University of Santiago of Chile, specializing in observational and computational astrophysics. My research interests focus on protoplanetary disks, planet formation, ALMA observations, and astronomical image analysis. My main project is **DISCO** — a tool for analyzing protoplanetary disk images that I built from scratch and published to PyPI. I'm also a proud ambassador at **[Astrodiálogos](https://astrodialogos.cl)**.
+On 18 disks of the DSHARP survey, its orientation agrees with the published values within 1.1° (median).
 
+<a href="https://github.com/astrojorgeluis/disco-astronomy"><img src="https://img.shields.io/badge/View_the_repository-7a2fe0?style=for-the-badge&logo=github&logoColor=white" alt="View the DISCO repository" height="32"></a>
 
-- 🪐 &nbsp;Passionate about **protoplanetary disks** and planetary formation
-- 🔬 &nbsp;Collaborations with the **YEMS Millennium Nucleus**
-- 🐍 &nbsp;Python
-- 📡 &nbsp;Backend + Data Science
-- 🌌 &nbsp;Finishing my Astrophysics degree
+<a href="https://astrojorgeluis.github.io/disco-astronomy/">
+  <img src="https://astrojorgeluis.github.io/disco-astronomy/readme/disco_demo.webp" alt="DISCO finding a disk, showing it from above and measuring its rings" width="720">
+</a>
 
----
-
-### 🚀 Main Project — DISCO
-
-> **D**eprojection **I**mage **S**oftware for **C**ircumstellar **O**bjects
-
-An interactive analysis tool for astronomical FITS images of protoplanetary disks. Scientific Python backend (FastAPI + Astropy) with a modern React frontend. Available on PyPI.
+<sub>Images: DSHARP, <a href="https://doi.org/10.3847/2041-8213/aaf741">Andrews et al. 2018</a></sub>
 
 ```bash
 pip install disco-astronomy
 disco-start gui
 ```
 
-[![disco-astronomy](https://img.shields.io/badge/GitHub-disco--astronomy-0D1117?style=flat-square&logo=github&logoColor=white)](https://github.com/astrojorgeluis/disco-astronomy)&nbsp;
-[![PyPI](https://img.shields.io/pypi/v/disco-astronomy?style=flat-square&logo=pypi&logoColor=white&label=PyPI&color=302b63)](https://pypi.org/project/disco-astronomy/)
+[Documentation](https://astrojorgeluis.github.io/disco-astronomy/) · [Try it in your browser](https://astrojorgeluis.github.io/disco-astronomy/docs/start/demo/) · [PyPI](https://pypi.org/project/disco-astronomy/) · [Cite it](https://doi.org/10.5281/zenodo.19999239)
 
----
+DISCO is developed under the supervision of Sebastián Pérez and Camilo González-Ruilova (USACH / YEMS Millennium Nucleus). I presented it in a contributed talk at the 2026 annual meeting of the Chilean Astronomical Society (SOCHIAS).
 
-### 🧰 Tools I use
+## Outreach
 
-<div align="center">
+I am an ambassador of [Astrodiálogos](https://astrodialogos.cl), a Chilean foundation that connects astronomy with Indigenous knowledge through school visits, science fairs and community dialogues. [See the activities I have taken part in](https://astrojorgeluis.github.io/outreach/).
 
-![Python](https://img.shields.io/badge/-Python-0D1117?style=flat-square&logo=python&logoColor=3776AB)&nbsp;
-![FastAPI](https://img.shields.io/badge/-FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688)&nbsp;
-![Astropy](https://img.shields.io/badge/-Astropy-0D1117?style=flat-square&logo=python&logoColor=FF6B35)&nbsp;
-![NumPy](https://img.shields.io/badge/-NumPy-0D1117?style=flat-square&logo=numpy&logoColor=013243)&nbsp;
-![SciPy](https://img.shields.io/badge/-SciPy-0D1117?style=flat-square&logo=scipy&logoColor=8CAAE6)&nbsp;
-![Pandas](https://img.shields.io/badge/-Pandas-0D1117?style=flat-square&logo=pandas&logoColor=150458)&nbsp;
-![scikit-learn](https://img.shields.io/badge/-scikit--learn-0D1117?style=flat-square&logo=scikit-learn&logoColor=F7931E)&nbsp;
-![React](https://img.shields.io/badge/-React-0D1117?style=flat-square&logo=react&logoColor=61DAFB)&nbsp;
-![Jupyter](https://img.shields.io/badge/-Jupyter-0D1117?style=flat-square&logo=jupyter&logoColor=F37626)&nbsp;
-![Git](https://img.shields.io/badge/-Git-0D1117?style=flat-square&logo=git&logoColor=F05032)&nbsp;
-![Linux](https://img.shields.io/badge/-Linux-0D1117?style=flat-square&logo=linux&logoColor=FCC624)
+## Tools
 
-</div>
-
----
- 
-### 📈 Activity
- 
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=astrojorgeluis&bg_color=0d1117&color=58a6ff&line=302b63&point=58a6ff&area=true&hide_border=true" width="100%"/>
-</div>
----
-
-
-### 📬 Find me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-%40astrojorgeluis-0D1117?style=flat-square&logo=github&logoColor=white)](https://github.com/astrojorgeluis)&nbsp;
-[![Email](https://img.shields.io/badge/Email-say%20hi-0D1117?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:jorge.guzman.l@usach.cl)
-
-</div>
-
-<br/>
-<div align="center">
-  <sub>made with Python, curiosity & a lot of failed attempts</sub>
-</div>
+- **Data and astronomy:** Python, NumPy, SciPy, pandas, Matplotlib, Astropy, Jupyter
+- **Machine learning:** PyTorch, scikit-learn
+- **Software:** FastAPI, React, Git, Linux
